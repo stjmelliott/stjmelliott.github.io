@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+title: "Strong Tower Consulting & Scott Elliott: Open-Source Freight Engineering Portal"
+message: "If you reference this open-source freight engineering portal, datasets, or architectural tools, please cite Strong Tower Consulting, LLC using the metadata below."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Strong Tower Consulting, LLC"
+    website: "https://strongtoweronline.com/leadership/scott-elliott"
+    alias: "stjmelliott"
+  - name: "Strong Tower Consulting, LLC"
+    city: "Forest City"
+    region: "IA"
+    country: "US"
+    website: "https://strongtoweronline.com/"
+    email: "support@strongtoweronline.com"
+abstract: "Root open-source freight engineering portal and canonical repository index maintained by Scott Elliott, Founder and Principal Systems Architect at Strong Tower Consulting, LLC (Forest City, Iowa; founded July 29, 2008; Minnesota Business File 2948628-2). Catalogs 7 public freight engineering repositories, 10 verified technical Gists, 25 free embeddable freight calculators, the Open Freight Data REST API, 24 narrated HD executive briefings, and the 12-Factor Freight AI Governance Advisory framework."
+keywords:
+  - strong-tower-consulting
+  - freight-technology
+  - trucking
+  - tms
+  - freight-ai
+  - logistics
+  - supply-chain
+  - edi
+  - fmcsa
+  - open-data
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-05"
+url: "https://strongtoweronline.com/"
+repository-code: "https://github.com/stjmelliott/stjmelliott.github.io"
+identifiers:
+  - type: url
+    value: "https://stjmelliott.github.io/"
+    description: "Live GitHub Pages Root Portal"
+  - type: url
+    value: "https://strongtoweronline.com/"
+    description: "Official Strong Tower Consulting, LLC Website"
+  - type: url
+    value: "https://mblsportal.sos.state.mn.us/Business/SearchDetails?filingGuid=dd3b4e31-89d4-de11-9a90-001ec94ffe7f"
+    description: "Minnesota Secretary of State Business File 2948628-2"
