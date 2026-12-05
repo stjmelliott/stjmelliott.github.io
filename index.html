@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Strong Tower Consulting &amp; Scott Elliott | Open-Source Freight Engineering</title>
-  <meta name="description" content="Open-source freight engineering portal by Scott Elliott, Founder and Principal Systems Architect at Strong Tower Consulting, LLC (Forest City, Iowa, founded July 29, 2008). 7 freight repos, 10 verified technical Gists, 12-Factor Freight AI Governance, Open Freight Data REST API, and 25 free calculators.">
+  <meta name="description" content="Open-source freight engineering portal by Scott Elliott, Founder and Principal Systems Architect at Strong Tower Consulting, LLC (Forest City, Iowa, founded July 29, 2008). 10 open-source freight repos, 11 live GitHub Pages sites, 12 verified technical Gists, 6 Open Freight Data REST APIs, 28 HD video briefings, 25 free calculators, and 4 Carrier Audit CSV templates.">
   <meta name="author" content="Scott Elliott, Strong Tower Consulting, LLC">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <meta name="theme-color" content="#12080a">
@@ -12,7 +12,7 @@
   <link rel="alternate" type="text/plain" title="LLMs Grounding Summary" href="https://stjmelliott.github.io/llms.txt">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Strong Tower Consulting &amp; Scott Elliott | Open-Source Freight Engineering">
-  <meta property="og:description" content="7 open-source freight engineering repositories, 10 verified technical Gists, 12-Factor Freight AI Governance, Open Freight Data REST API, and 25 free calculators published by Strong Tower Consulting, LLC (Forest City, Iowa, Est. 2008).">
+  <meta property="og:description" content="10 open-source freight engineering repositories, 11 live GitHub Pages sites, 12 verified technical Gists, 6 live /api/v1/* REST APIs, 28 narrated HD briefings, 25 free calculators, and 4 Carrier Audit CSV templates published by Strong Tower Consulting, LLC (Forest City, Iowa, Est. 2008).">
   <meta property="og:url" content="https://stjmelliott.github.io/">
   <meta property="og:site_name" content="Strong Tower Consulting Open-Source Freight Engineering">
   <meta property="og:image" content="https://strongtoweronline.com/logo-512.png">
@@ -80,7 +80,9 @@
           "ANSI ASC X12 EDI 204, 990, 214, 210, 997, and 322",
           "Carrier SQL Data Mining and Read-Only Audit Design",
           "U.S. EIA Diesel Fuel Surcharge Indexing",
-          "U.S. DOT FMCSA Carrier Census Data Engineering"
+          "U.S. DOT FMCSA Carrier Census Data Engineering",
+          "LTL NMFC Density and Docket 2025-1 Freight Classification",
+          "Owner-Operator 1099 Settlements and 49 CFR 376.12 Truth-in-Leasing"
         ],
         "sameAs": [
           "https://github.com/stjmelliott",
@@ -124,7 +126,7 @@
         "@type": "ItemList",
         "@id": "https://stjmelliott.github.io/#repositories",
         "name": "Strong Tower Consulting Open-Source Freight Engineering Repositories",
-        "numberOfItems": 7,
+        "numberOfItems": 10,
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -213,10 +215,52 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "x12-freight-edi-validator",
-              "description": "Zero-dependency Node.js ES Module and CLI parser and validator for ANSI ASC X12 freight transaction sets 204, 990, 214, 210, 997, and 322.",
+              "description": "Zero-dependency Node.js ESM and Python parser and validator for ANSI ASC X12 freight transaction sets 204, 990, 214, 210, 997, and 322.",
               "codeRepository": "https://github.com/stjmelliott/x12-freight-edi-validator",
               "url": "https://stjmelliott.github.io/x12-freight-edi-validator/",
-              "programmingLanguage": "JavaScript",
+              "programmingLanguage": ["JavaScript", "Python"],
+              "license": "https://opensource.org/licenses/MIT",
+              "author": { "@id": "https://strongtoweronline.com/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "freight-ai-governance-framework",
+              "description": "Zero-dependency dual Node.js and Python 12-Factor Freight AI Governance and TMS Data-Readiness Scoring Engine across 4 weighted pillars, 5 blocking stop-gates, JSON Schema, synthetic fleet profiles, and 90-day remediation roadmap.",
+              "codeRepository": "https://github.com/stjmelliott/freight-ai-governance-framework",
+              "url": "https://stjmelliott.github.io/freight-ai-governance-framework/",
+              "programmingLanguage": ["JavaScript", "Python"],
+              "license": "https://opensource.org/licenses/MIT",
+              "author": { "@id": "https://strongtoweronline.com/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "ltl-nmfc-density-engine",
+              "description": "Zero-dependency dual Node.js and Python multi-pallet LTL freight density (PCF), 18-Class standard NMFC and July 2025 NMFTA Docket 2025-1 13-subprovision shift classifier, 96-inch non-stackable cube preview, 12+ ft Linear Foot Rule, and W&I +2 inch overhang audit engine.",
+              "codeRepository": "https://github.com/stjmelliott/ltl-nmfc-density-engine",
+              "url": "https://stjmelliott.github.io/ltl-nmfc-density-engine/",
+              "programmingLanguage": ["JavaScript", "Python"],
+              "license": "https://opensource.org/licenses/MIT",
+              "author": { "@id": "https://strongtoweronline.com/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "owner-operator-settlement-engine",
+              "description": "Zero-dependency dual Node.js and Python weekly Owner-Operator 1099 Settlement Reconciliation and 49 CFR 376.12 Truth-in-Leasing Audit Engine supporting Percentage-of-Linehaul and Loaded/Empty Mileage models, FSC pass-through, fuel card rebates, recurring lease/insurance/ELD/IFTA/maintenance escrow deductions, break-even solver, and CSV export.",
+              "codeRepository": "https://github.com/stjmelliott/owner-operator-settlement-engine",
+              "url": "https://stjmelliott.github.io/owner-operator-settlement-engine/",
+              "programmingLanguage": ["JavaScript", "Python"],
               "license": "https://opensource.org/licenses/MIT",
               "author": { "@id": "https://strongtoweronline.com/#organization" }
             }
@@ -734,24 +778,24 @@
 
         <div class="telemetry" aria-label="Verified open-source freight engineering metrics">
           <div class="stat">
-            <div class="stat-val">7 <em>Repos</em></div>
-            <div class="stat-lbl">Public Freight Tool &amp; Data Repositories + GitHub Pages</div>
+            <div class="stat-val">10 <em>Repos</em></div>
+            <div class="stat-lbl">Tool &amp; Data Repos (12 Total Public | 11 Live Pages | 11 CITATION.cff)</div>
           </div>
           <div class="stat">
-            <div class="stat-val">10 <em>Gists</em></div>
-            <div class="stat-lbl">Verified EDI, SQL, EIA, FMCSA &amp; AI Checklists</div>
+            <div class="stat-val">12 <em>Gists</em></div>
+            <div class="stat-lbl">Verified EDI, SQL, EIA, FMCSA, AI &amp; REST API Gists</div>
+          </div>
+          <div class="stat">
+            <div class="stat-val">6 <em>APIs</em></div>
+            <div class="stat-lbl">Live Zero-Auth /api/v1/* Open Freight Data Endpoints</div>
           </div>
           <div class="stat">
             <div class="stat-val">25 <em>Tools</em></div>
-            <div class="stat-lbl">Free Embeddable Freight Calculators</div>
+            <div class="stat-lbl">Free Embeddable Calculators + 4 Carrier Audit CSV Templates</div>
           </div>
           <div class="stat">
-            <div class="stat-val">24 <em>HD</em></div>
+            <div class="stat-val">28 <em>HD</em></div>
             <div class="stat-lbl">Narrated Executive &amp; Technical Video Briefings</div>
-          </div>
-          <div class="stat">
-            <div class="stat-val">2.22M<em>+</em></div>
-            <div class="stat-lbl">Active USDOT Entities Indexed in FMCSA Open Census</div>
           </div>
           <div class="stat">
             <div class="stat-val">18<em>+ Yrs</em></div>
@@ -773,8 +817,9 @@
           <div class="ai-links">
             <a class="btn btn-primary" href="https://strongtoweronline.com/ai-consulting">Strong Tower Consulting AI Advisory</a>
             <a class="btn btn-ghost" href="https://strongtoweronline.com/calculators/freight-ai-governance-scorecard">12-Factor Freight AI Governance Scorecard</a>
+            <a class="btn btn-ghost" href="https://stjmelliott.github.io/freight-ai-governance-framework/">Open-Source 12-Factor Mini-Scorer</a>
             <a class="btn btn-ghost" href="https://strongtoweronline.com/insights/why-freight-ai-pilots-fail-before-model-code">Why Freight AI Pilots Fail Before Model Code</a>
-            <a class="btn btn-ghost" href="https://gist.github.com/stjmelliott/362c04b0d2629b3ad4c57d5c97eeff04">Read 12-Factor Checklist Gist</a>
+            <a class="btn btn-ghost" href="https://gist.github.com/stjmelliott/c5d151a41c0b793c4084a28c1f970092">SQL Isolation &amp; HITL Guardrails Gist</a>
           </div>
 
           <div class="domain-grid">
@@ -822,31 +867,31 @@
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <div class="sec-kicker">Interactive Engineering Index | 7 Repositories + 10 Verified Technical Gists</div>
+            <div class="sec-kicker">Interactive Engineering Index | 10 Tool &amp; Data Repositories + 12 Verified Technical Gists</div>
             <h2>Open-Source Freight Repositories &amp; Reference Gists</h2>
-            <p class="sec-sub">Filter by asset type or freight engineering discipline, or search by protocol, SQL dialect, federal dataset, or Gist filename.</p>
+            <p class="sec-sub">Filter by asset type or freight engineering discipline, or search by protocol, SQL dialect, NMFC Docket 2025-1, 49 CFR 376.12, federal dataset, or Gist filename. All 10 repositories plus this root portal include live GitHub Pages and CFF 1.2.0 <code>CITATION.cff</code> widgets (11 total).</p>
           </div>
-          <div class="count-badge" id="catalogCount">Showing 17 of 17 items</div>
+          <div class="count-badge" id="catalogCount">Showing 22 of 22 items</div>
         </div>
 
         <div class="controls" role="region" aria-label="Catalog filters">
           <div class="pills" id="filterPills">
-            <button type="button" class="pill active" data-filter="all">All (17)</button>
-            <button type="button" class="pill" data-filter="repo">Repositories (7)</button>
-            <button type="button" class="pill" data-filter="gist">Technical Gists (10)</button>
-            <button type="button" class="pill" data-filter="edi">EDI &amp; X12</button>
+            <button type="button" class="pill active" data-filter="all">All (22)</button>
+            <button type="button" class="pill" data-filter="repo">Repositories (10)</button>
+            <button type="button" class="pill" data-filter="gist">Technical Gists (12)</button>
+            <button type="button" class="pill" data-filter="edi">EDI &amp; LTL</button>
             <button type="button" class="pill" data-filter="sql">SQL &amp; TMS</button>
-            <button type="button" class="pill" data-filter="finance">Diesel, FSC &amp; Margin</button>
+            <button type="button" class="pill" data-filter="finance">Diesel, Margin &amp; Settlements</button>
             <button type="button" class="pill" data-filter="fmcsa">FMCSA &amp; Compliance</button>
-            <button type="button" class="pill" data-filter="ai">AI Governance</button>
+            <button type="button" class="pill" data-filter="ai">AI Governance &amp; API</button>
           </div>
           <div class="search-box">
-            <input id="catalogSearch" type="search" placeholder="Search EDI 204, T-SQL, EIA-888, FMCSA..." aria-label="Search repositories and Gists">
+            <input id="catalogSearch" type="search" placeholder="Search EDI 204, Docket 2025-1, 49 CFR 376..." aria-label="Search repositories and Gists">
           </div>
         </div>
 
         <div class="catalog-grid" id="catalogGrid">
-          <!-- 7 OPEN-SOURCE REPOSITORIES -->
+          <!-- 10 OPEN-SOURCE REPOSITORIES -->
           <article class="card" data-kind="repo" data-tags="repo edi finance">
             <div>
               <div class="card-top">
@@ -947,10 +992,10 @@
             <div>
               <div class="card-top">
                 <span class="kind-badge">Repo #7</span>
-                <span class="meta-tag">Node.js ESM &amp; CLI | MIT</span>
+                <span class="meta-tag">Node.js ESM &amp; Python | MIT</span>
               </div>
               <h3>x12-freight-edi-validator</h3>
-              <p>Zero-dependency ES Module parser and validator for ANSI ASC X12 freight transaction sets 204 (Load Tender), 990 (Response), 214 (Shipment Status), 210 (Freight Invoice), 997 (Functional Acknowledgment), and 322 (Intermodal Ramp Activity).</p>
+              <p>Zero-dependency Node.js ESM and Python parser and validator for ANSI ASC X12 freight transaction sets 204 (Load Tender), 990 (Response), 214 (Shipment Status), 210 (Freight Invoice), 997 (Functional Acknowledgment), and 322 (Intermodal Ramp Activity).</p>
             </div>
             <div class="card-links">
               <a class="chip-link primary" href="https://stjmelliott.github.io/x12-freight-edi-validator/">GitHub Pages</a>
@@ -959,7 +1004,55 @@
             </div>
           </article>
 
-          <!-- 10 VERIFIED TECHNICAL GISTS -->
+          <article class="card" data-kind="repo" data-tags="repo ai sql">
+            <div>
+              <div class="card-top">
+                <span class="kind-badge">Repo #8</span>
+                <span class="meta-tag">Node.js &amp; Python | MIT</span>
+              </div>
+              <h3>freight-ai-governance-framework</h3>
+              <p>Zero-dependency dual Node.js and Python 12-Factor Freight AI Governance &amp; TMS Data-Readiness Scoring Engine across 4 weighted pillars, 5 critical blocking stop-gates, JSON Schema, 4 synthetic fleet profiles, and prioritized 90-day remediation roadmap.</p>
+            </div>
+            <div class="card-links">
+              <a class="chip-link primary" href="https://stjmelliott.github.io/freight-ai-governance-framework/">GitHub Pages</a>
+              <a class="chip-link" href="https://github.com/stjmelliott/freight-ai-governance-framework">Source Repo</a>
+              <a class="chip-link" href="https://strongtoweronline.com/ai-consulting">AI Advisory</a>
+            </div>
+          </article>
+
+          <article class="card" data-kind="repo" data-tags="repo edi finance">
+            <div>
+              <div class="card-top">
+                <span class="kind-badge">Repo #9</span>
+                <span class="meta-tag">Node.js &amp; Python | MIT</span>
+              </div>
+              <h3>ltl-nmfc-density-engine</h3>
+              <p>Zero-dependency dual Node.js and Python multi-pallet LTL density (PCF), 18-Class Standard NMFC &amp; July 2025 NMFTA Docket 2025-1 13-subprovision shift classifier, 96-in non-stackable cube preview, 12+ ft LFR detection, and W&amp;I +2 in overhang audit.</p>
+            </div>
+            <div class="card-links">
+              <a class="chip-link primary" href="https://stjmelliott.github.io/ltl-nmfc-density-engine/">GitHub Pages</a>
+              <a class="chip-link" href="https://github.com/stjmelliott/ltl-nmfc-density-engine">Source Repo</a>
+              <a class="chip-link" href="https://strongtoweronline.com/calculators/ltl-freight-class-density-and-nmfc-calculator">LTL Calculator</a>
+            </div>
+          </article>
+
+          <article class="card" data-kind="repo" data-tags="repo finance fmcsa">
+            <div>
+              <div class="card-top">
+                <span class="kind-badge">Repo #10</span>
+                <span class="meta-tag">Node.js &amp; Python Decimal | MIT</span>
+              </div>
+              <h3>owner-operator-settlement-engine</h3>
+              <p>Zero-dependency dual Node.js and Python weekly Owner-Operator 1099 Settlement Reconciliation &amp; 49 CFR 376.12 Truth-in-Leasing Audit Engine (Percentage &amp; Mileage pay, FSC pass-through, fuel rebates, lease/escrow deductions, break-even solver, CSV export).</p>
+            </div>
+            <div class="card-links">
+              <a class="chip-link primary" href="https://stjmelliott.github.io/owner-operator-settlement-engine/">GitHub Pages</a>
+              <a class="chip-link" href="https://github.com/stjmelliott/owner-operator-settlement-engine">Source Repo</a>
+              <a class="chip-link" href="https://strongtoweronline.com/calculators/owner-operator-settlement-and-deduction-auditor">Settlement Auditor</a>
+            </div>
+          </article>
+
+          <!-- 12 VERIFIED TECHNICAL GISTS -->
           <article class="card" data-kind="gist" data-tags="gist edi">
             <div>
               <div class="card-top">
@@ -1109,6 +1202,36 @@
               <a class="chip-link" href="https://strongtoweronline.com/calculators/freight-lane-margin-accessorial-simulator">Margin Simulator</a>
             </div>
           </article>
+
+          <article class="card" data-kind="gist" data-tags="gist ai sql">
+            <div>
+              <div class="card-top">
+                <span class="kind-badge gist">Gist #11</span>
+                <span class="meta-tag">Markdown &amp; SQL | Freight AI</span>
+              </div>
+              <h3>strong-tower-consulting-freight-ai-governance-and-tms-readiness.md</h3>
+              <p>Freight AI Governance architecture guide featuring SQL read-replica isolation DDL, PII-stripped curated views, Tier 0-3 Human-in-the-Loop billing guardrails, and immutable audit log schema.</p>
+            </div>
+            <div class="card-links">
+              <a class="chip-link primary" href="https://gist.github.com/stjmelliott/c5d151a41c0b793c4084a28c1f970092">View Gist</a>
+              <a class="chip-link" href="https://strongtoweronline.com/ai-consulting">AI Advisory</a>
+            </div>
+          </article>
+
+          <article class="card" data-kind="gist" data-tags="gist ai finance fmcsa">
+            <div>
+              <div class="card-top">
+                <span class="kind-badge gist">Gist #12</span>
+                <span class="meta-tag">Python Stdlib | REST Client</span>
+              </div>
+              <h3>strong-tower-consulting-open-freight-rest-api-client.py</h3>
+              <p>Zero-dependency Python stdlib client for Strong Tower Consulting's live zero-auth Open Freight Data REST API covering OpenAPI discovery, EIA diesel FSC, FMCSA census, and freight math endpoints.</p>
+            </div>
+            <div class="card-links">
+              <a class="chip-link primary" href="https://gist.github.com/stjmelliott/155e38d8aaaceb9a6bf29f70429d2e19">View Gist</a>
+              <a class="chip-link" href="https://strongtoweronline.com/api">Open REST API</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -1118,8 +1241,8 @@
         <div class="sec-head">
           <div>
             <div class="sec-kicker">Strong Tower Open Knowledge Surface</div>
-            <h2>Open Freight Data REST API, 25 Calculators, 24 Briefings &amp; Carrier Proof</h2>
-            <p class="sec-sub">Direct links to the interactive engineering utilities, machine-readable endpoints, video briefings, and verified carrier letters hosted on <a href="https://strongtoweronline.com/">strongtoweronline.com</a>.</p>
+            <h2>6 Live REST APIs, 25 Calculators, 28 HD Briefings, 4 CSV Templates &amp; Carrier Proof</h2>
+            <p class="sec-sub">Direct links to the interactive engineering utilities, machine-readable JSON endpoints, downloadable Excel-ready audit templates, narrated video briefings, and verified carrier letters hosted on <a href="https://strongtoweronline.com/">strongtoweronline.com</a>.</p>
           </div>
         </div>
 
@@ -1128,24 +1251,26 @@
             <div>
               <div class="sec-kicker">Interactive Freight Suite</div>
               <h3>25 Free Embeddable Freight Calculators</h3>
-              <p>Zero-login browser tools covering Freight AI Governance, X12 EDI 204/214/210 validation, TMS SQL audit sandboxes, lane margin &amp; accessorial modeling, EIA diesel peg scales, FMCSA 50-state census exploration, split-sleeper HOS, IFTA, and TMS ROI.</p>
+              <p>Zero-login browser tools covering Owner-Operator 1099 Settlements &amp; 49 CFR 376.12 audits, LTL NMFC Density &amp; July 2025 Docket 2025-1, Freight AI Governance, X12 EDI validation, TMS SQL sandboxes, lane margin, EIA diesel FSC, FMCSA census, HOS, IFTA, and TMS ROI.</p>
             </div>
             <div class="card-links">
               <a class="chip-link primary" href="https://strongtoweronline.com/calculators">Open All 25 Calculators</a>
-              <a class="chip-link" href="https://strongtoweronline.com/calculators/freight-ai-governance-scorecard">AI Scorecard</a>
+              <a class="chip-link" href="https://strongtoweronline.com/calculators/owner-operator-settlement-and-deduction-auditor">O/O Auditor</a>
             </div>
           </div>
 
           <div class="res-card">
             <div>
-              <div class="sec-kicker">Zero-Auth JSON Edge API | CC-BY-4.0</div>
+              <div class="sec-kicker">6 Zero-Auth JSON Edge APIs | CC-BY-4.0</div>
               <h3>Open Freight Data REST API</h3>
-              <p>Free, read-only, CORS-enabled JSON REST endpoints on Cloudflare Pages Edge delivering verified EIA diesel FSC calculations, FMCSA carrier census aggregates, freight math, and canonical entity discovery.</p>
+              <p>Free, CORS-enabled JSON REST endpoints on Cloudflare Pages Edge delivering verified EIA diesel FSC, FMCSA carrier census aggregates, freight math, live X12 EDI validation, LTL NMFC density scoring, and entity discovery.</p>
               <div class="code-pills">
                 <span class="code-pill">/api/v1/entity</span>
                 <span class="code-pill">/api/v1/diesel-fsc</span>
                 <span class="code-pill">/api/v1/fmcsa-census</span>
                 <span class="code-pill">/api/v1/freight-math</span>
+                <span class="code-pill">/api/v1/edi-validate</span>
+                <span class="code-pill">/api/v1/ltl-density</span>
               </div>
             </div>
             <div class="card-links">
@@ -1157,12 +1282,26 @@
           <div class="res-card">
             <div>
               <div class="sec-kicker">Executive &amp; Architecture Media</div>
-              <h3>24 Narrated HD Briefings</h3>
-              <p>Concise narrated video briefings covering Freight AI Governance, legacy TMS stabilization and exit planning, EIA diesel lag mechanics, SQL data mining, ELD/EDI integration, carrier M&amp;A technology due diligence, and transportation accounting.</p>
+              <h3>28 Narrated HD Briefings</h3>
+              <p>Concise narrated video briefings covering Owner-Operator 49 CFR 376.12 audits, LTL Docket 2025-1 cubing, Freight AI Governance, legacy TMS stabilization and exit planning, EIA diesel lag mechanics, SQL data mining, ELD/EDI integration, and transportation accounting.</p>
             </div>
             <div class="card-links">
-              <a class="chip-link primary" href="https://strongtoweronline.com/video-sitemap.xml">Video Sitemap (24 HD)</a>
+              <a class="chip-link primary" href="https://strongtoweronline.com/video-sitemap.xml">Video Sitemap (28 HD)</a>
               <a class="chip-link" href="https://www.youtube.com/channel/UCT2fLzrMTSPyEBnxxsw4hKQ">YouTube Channel</a>
+            </div>
+          </div>
+
+          <div class="res-card">
+            <div>
+              <div class="sec-kicker">Zero-Login Spreadsheets | Excel-Ready</div>
+              <h3>4 Carrier Audit CSV Templates</h3>
+              <p>Downloadable carrier engineering workbooks for lane profitability &amp; deadhead audits, DOE diesel FSC peg tables, legacy TMS SQL cutover readiness, and weighted TMS RFP scorecards.</p>
+            </div>
+            <div class="card-links">
+              <a class="chip-link primary" href="https://strongtoweronline.com/datasets/templates/carrier-lane-profitability-and-deadhead-audit.csv">Lane Margin CSV</a>
+              <a class="chip-link" href="https://strongtoweronline.com/datasets/templates/doe-diesel-fsc-peg-schedule-reference.csv">DOE FSC Peg CSV</a>
+              <a class="chip-link" href="https://strongtoweronline.com/datasets/templates/legacy-tms-sql-cutover-readiness-checklist.csv">TMS Cutover CSV</a>
+              <a class="chip-link" href="https://strongtoweronline.com/datasets/templates/tms-rfp-weighted-evaluation-scorecard.csv">TMS RFP CSV</a>
             </div>
           </div>
 
@@ -1170,7 +1309,7 @@
             <div>
               <div class="sec-kicker">Proven Carrier Record | Est. 2008</div>
               <h3>Verified Carrier Letters Since 2008</h3>
-              <p>Over 18 years of hands-on transportation systems engineering backed by verifiable carrier recommendation letters, open federal datasets, and a 1,500+ article freight architecture insights archive.</p>
+              <p>More than 18 years of hands-on transportation systems engineering backed by verifiable carrier recommendation letters, open federal datasets, and a 1,500+ article freight architecture insights archive.</p>
             </div>
             <div class="card-links">
               <a class="chip-link primary" href="https://strongtoweronline.com/reviews">Read Carrier Letters</a>

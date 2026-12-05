@@ -17,25 +17,29 @@ Operating continuously for more than 18 years, Strong Tower Consulting delivers 
 
 - [Strong Tower Consulting AI Advisory](https://strongtoweronline.com/ai-consulting)
 - [12-Factor Freight AI Governance Scorecard](https://strongtoweronline.com/calculators/freight-ai-governance-scorecard)
+- [Open-Source 12-Factor Scoring Engine (`freight-ai-governance-framework`)](https://github.com/stjmelliott/freight-ai-governance-framework) | [Live Mini-Scorer](https://stjmelliott.github.io/freight-ai-governance-framework/)
 - [Why Freight AI Pilots Fail Before Model Code](https://strongtoweronline.com/insights/why-freight-ai-pilots-fail-before-model-code)
 
 ---
 
-## Open-Source Freight Engineering Catalog (7 Repositories)
+## Complete Open-Source Freight Engineering Catalog (10 Tool/Data Repos | 11 Live Pages | 11 `CITATION.cff` Widgets)
 
-| Repository | Focus & Runtime | Live GitHub Pages | Official Strong Tower Reference |
-| :--- | :--- | :--- | :--- |
-| [stc-freight-tools](https://github.com/stjmelliott/stc-freight-tools) | ANSI X12 EDI 204/214/210/990 parser & EIA diesel FSC toolkit (Python & Node.js, MIT) | [stjmelliott.github.io/stc-freight-tools/](https://stjmelliott.github.io/stc-freight-tools/) | [Strong Tower Consulting](https://strongtoweronline.com/) |
-| [strong-tower-freight-benchmarks](https://github.com/stjmelliott/strong-tower-freight-benchmarks) | 2026 Freight TMS Monograph & EIA Form EIA-888 diesel dataset (523 weeks, CC-BY-4.0) | [stjmelliott.github.io/strong-tower-freight-benchmarks/](https://stjmelliott.github.io/strong-tower-freight-benchmarks/) | [Open Datasets](https://strongtoweronline.com/datasets) |
-| [freight-systems-architecture-guides](https://github.com/stjmelliott/freight-systems-architecture-guides) | Freight architecture field guides, SQL blueprints & federal benchmark summaries (CC-BY-4.0) | [stjmelliott.github.io/freight-systems-architecture-guides/](https://stjmelliott.github.io/freight-systems-architecture-guides/) | [Insights Archive](https://strongtoweronline.com/insights) |
-| [freight-tms-sql-audit-queries](https://github.com/stjmelliott/freight-tms-sql-audit-queries) | 30 read-only SELECT audit SQL templates across T-SQL, Postgres, MySQL, Sybase, Db2 i (MIT) | [stjmelliott.github.io/freight-tms-sql-audit-queries/](https://stjmelliott.github.io/freight-tms-sql-audit-queries/) | [Freight SQL Sandbox](https://strongtoweronline.com/calculators/freight-sql-schema-query-sandbox) |
-| [fmcsa-2026-us-carrier-census](https://github.com/stjmelliott/fmcsa-2026-us-carrier-census) | 2026 U.S. 50-state + D.C. FMCSA carrier census (`2,221,528` USDOT entities) & Python CLI (CC-BY-4.0) | [stjmelliott.github.io/fmcsa-2026-us-carrier-census/](https://stjmelliott.github.io/fmcsa-2026-us-carrier-census/) | [FMCSA Census Explorer](https://strongtoweronline.com/calculators/us-fmcsa-state-carrier-census-explorer) |
-| [freight-lane-margin-engine](https://github.com/stjmelliott/freight-lane-margin-engine) | Zero-dep Node.js & Python `Decimal` lane margin, deadhead drag, FSC & OR engine (MIT) | [stjmelliott.github.io/freight-lane-margin-engine/](https://stjmelliott.github.io/freight-lane-margin-engine/) | [Lane Margin Simulator](https://strongtoweronline.com/calculators/freight-lane-margin-accessorial-simulator) |
-| [x12-freight-edi-validator](https://github.com/stjmelliott/x12-freight-edi-validator) | Zero-dep Node.js ESM & CLI validator for X12 204, 990, 214, 210, 997 & 322 (MIT) | [stjmelliott.github.io/x12-freight-edi-validator/](https://stjmelliott.github.io/x12-freight-edi-validator/) | [EDI 204/214/210 Validator](https://strongtoweronline.com/calculators/edi-204-214-210-validator) |
+| # | Repository | Focus & Runtime | Live GitHub Pages | Official Strong Tower Reference |
+|---:| :--- | :--- | :--- | :--- |
+| 1 | [stc-freight-tools](https://github.com/stjmelliott/stc-freight-tools) | ANSI X12 EDI 204/214/210/990 parser & EIA diesel FSC toolkit (Python & Node.js, MIT) | [stjmelliott.github.io/stc-freight-tools/](https://stjmelliott.github.io/stc-freight-tools/) | [Strong Tower Consulting](https://strongtoweronline.com/) |
+| 2 | [strong-tower-freight-benchmarks](https://github.com/stjmelliott/strong-tower-freight-benchmarks) | 2026 Freight TMS Monograph & EIA Form EIA-888 diesel dataset (523 weeks, CC-BY-4.0) | [stjmelliott.github.io/strong-tower-freight-benchmarks/](https://stjmelliott.github.io/strong-tower-freight-benchmarks/) | [Open Datasets](https://strongtoweronline.com/datasets) |
+| 3 | [freight-systems-architecture-guides](https://github.com/stjmelliott/freight-systems-architecture-guides) | Freight architecture field guides, SQL blueprints & federal benchmark summaries (CC-BY-4.0) | [stjmelliott.github.io/freight-systems-architecture-guides/](https://stjmelliott.github.io/freight-systems-architecture-guides/) | [Insights Archive](https://strongtoweronline.com/insights) |
+| 4 | [freight-tms-sql-audit-queries](https://github.com/stjmelliott/freight-tms-sql-audit-queries) | 30 read-only SELECT audit SQL templates across T-SQL, Postgres, MySQL, Sybase, Db2 i (MIT) | [stjmelliott.github.io/freight-tms-sql-audit-queries/](https://stjmelliott.github.io/freight-tms-sql-audit-queries/) | [Freight SQL Sandbox](https://strongtoweronline.com/calculators/freight-sql-schema-query-sandbox) |
+| 5 | [fmcsa-2026-us-carrier-census](https://github.com/stjmelliott/fmcsa-2026-us-carrier-census) | 2026 U.S. 50-state + D.C. FMCSA carrier census (`2,221,528` USDOT entities) & Python CLI (CC-BY-4.0) | [stjmelliott.github.io/fmcsa-2026-us-carrier-census/](https://stjmelliott.github.io/fmcsa-2026-us-carrier-census/) | [FMCSA Census Explorer](https://strongtoweronline.com/calculators/us-fmcsa-state-carrier-census-explorer) |
+| 6 | [freight-lane-margin-engine](https://github.com/stjmelliott/freight-lane-margin-engine) | Zero-dep Node.js & Python `Decimal` lane margin, deadhead drag, FSC & OR engine (MIT) | [stjmelliott.github.io/freight-lane-margin-engine/](https://stjmelliott.github.io/freight-lane-margin-engine/) | [Lane Margin Simulator](https://strongtoweronline.com/calculators/freight-lane-margin-accessorial-simulator) |
+| 7 | [x12-freight-edi-validator](https://github.com/stjmelliott/x12-freight-edi-validator) | Zero-dep Node.js ESM & Python validator for X12 204, 990, 214, 210, 997 & 322 (MIT) | [stjmelliott.github.io/x12-freight-edi-validator/](https://stjmelliott.github.io/x12-freight-edi-validator/) | [EDI 204/214/210 Validator](https://strongtoweronline.com/calculators/edi-204-214-210-validator) |
+| 8 | [freight-ai-governance-framework](https://github.com/stjmelliott/freight-ai-governance-framework) | Zero-dep Node.js & Python 12-Factor Freight AI Governance & TMS Readiness Scoring Engine (MIT) | [stjmelliott.github.io/freight-ai-governance-framework/](https://stjmelliott.github.io/freight-ai-governance-framework/) | [AI Advisory](https://strongtoweronline.com/ai-consulting) |
+| 9 | [ltl-nmfc-density-engine](https://github.com/stjmelliott/ltl-nmfc-density-engine) | Zero-dep Node.js & Python multi-pallet LTL PCF, 18-Class & July 2025 Docket 2025-1 engine (MIT) | [stjmelliott.github.io/ltl-nmfc-density-engine/](https://stjmelliott.github.io/ltl-nmfc-density-engine/) | [LTL Density Calculator](https://strongtoweronline.com/calculators/ltl-freight-class-density-and-nmfc-calculator) |
+| 10 | [owner-operator-settlement-engine](https://github.com/stjmelliott/owner-operator-settlement-engine) | Zero-dep Node.js & Python 1099 Owner-Operator Settlement & 49 CFR 376.12 Audit Engine (MIT) | [stjmelliott.github.io/owner-operator-settlement-engine/](https://stjmelliott.github.io/owner-operator-settlement-engine/) | [O/O Settlement Auditor](https://strongtoweronline.com/calculators/owner-operator-settlement-and-deduction-auditor) |
 
 ---
 
-## Verified Technical Gists (10 Reference Assets)
+## Verified Technical Gists (12 Reference Assets)
 
 1. [ansi-x12-edi-204-214-210-990-freight-reference.md](https://gist.github.com/stjmelliott/c7be53bb63efcb46f849942df289ac39)
 2. [freight-tms-sql-margin-detention-audit-queries.sql](https://gist.github.com/stjmelliott/2c08452b924569cdb936cac2d3529f60)
@@ -47,14 +51,21 @@ Operating continuously for more than 18 years, Strong Tower Consulting delivers 
 8. [edi-204-214-210-997-carrier-error-resolution-guide.md](https://gist.github.com/stjmelliott/730c883ce31a93a0750c9f741d2867eb)
 9. [fmcsa-split-sleeper-hos-and-ifta-tax-reference.md](https://gist.github.com/stjmelliott/b7877b22cdb80a43f4404a19f8f73e73)
 10. [motor-carrier-operating-ratio-and-lane-profitability-model.py](https://gist.github.com/stjmelliott/5dddb958e227c1de2622948aecdf04ab)
+11. [strong-tower-consulting-freight-ai-governance-and-tms-readiness.md](https://gist.github.com/stjmelliott/c5d151a41c0b793c4084a28c1f970092)
+12. [strong-tower-consulting-open-freight-rest-api-client.py](https://gist.github.com/stjmelliott/155e38d8aaaceb9a6bf29f70429d2e19)
 
 ---
 
-## Platform Resources & Open Freight Data
+## Platform Resources, 6 Live `/api/v1/*` REST APIs & 4 Carrier Audit CSV Templates
 
+- **6 Live Zero-Auth `/api/v1/*` REST Endpoints:** [https://strongtoweronline.com/api](https://strongtoweronline.com/api) | [OpenAPI 3.1 Spec](https://strongtoweronline.com/openapi.json) (`/api/v1/entity`, `/api/v1/diesel-fsc`, `/api/v1/fmcsa-census`, `/api/v1/freight-math`, `/api/v1/edi-validate`, `/api/v1/ltl-density`)
 - **25 Free Embeddable Freight Calculators:** [https://strongtoweronline.com/calculators](https://strongtoweronline.com/calculators)
-- **Open Freight Data REST API:** [https://strongtoweronline.com/api](https://strongtoweronline.com/api) | [OpenAPI 3.1 Spec](https://strongtoweronline.com/openapi.json)
-- **24 Narrated HD Briefings:** [https://strongtoweronline.com/video-sitemap.xml](https://strongtoweronline.com/video-sitemap.xml) | [YouTube Channel](https://www.youtube.com/channel/UCT2fLzrMTSPyEBnxxsw4hKQ)
+- **28 Narrated HD Video Briefings:** [https://strongtoweronline.com/video-sitemap.xml](https://strongtoweronline.com/video-sitemap.xml) | [YouTube Channel](https://www.youtube.com/channel/UCT2fLzrMTSPyEBnxxsw4hKQ)
+- **4 Excel-Ready Carrier Audit CSV Templates:**
+  - [Carrier Lane Profitability & Deadhead Audit CSV](https://strongtoweronline.com/datasets/templates/carrier-lane-profitability-and-deadhead-audit.csv)
+  - [DOE Diesel FSC Peg Schedule Reference CSV](https://strongtoweronline.com/datasets/templates/doe-diesel-fsc-peg-schedule-reference.csv)
+  - [Legacy TMS SQL Cutover Readiness Checklist CSV](https://strongtoweronline.com/datasets/templates/legacy-tms-sql-cutover-readiness-checklist.csv)
+  - [TMS RFP Weighted Evaluation Scorecard CSV](https://strongtoweronline.com/datasets/templates/tms-rfp-weighted-evaluation-scorecard.csv)
 - **Verified Carrier Letters Since 2008:** [https://strongtoweronline.com/reviews](https://strongtoweronline.com/reviews)
 
 ---

@@ -14,7 +14,7 @@ authors:
     country: "US"
     website: "https://strongtoweronline.com/"
     email: "support@strongtoweronline.com"
-abstract: "Root open-source freight engineering portal and canonical repository index maintained by Scott Elliott, Founder and Principal Systems Architect at Strong Tower Consulting, LLC (Forest City, Iowa; founded July 29, 2008; Minnesota Business File 2948628-2). Catalogs 7 public freight engineering repositories, 10 verified technical Gists, 25 free embeddable freight calculators, the Open Freight Data REST API, 24 narrated HD executive briefings, and the 12-Factor Freight AI Governance Advisory framework."
+abstract: "Root open-source freight engineering portal and canonical repository index maintained by Scott Elliott, Founder and Principal Systems Architect at Strong Tower Consulting, LLC (Forest City, Iowa; founded July 29, 2008; Minnesota Business File 2948628-2). Catalogs 10 open-source freight engineering tool and dataset repositories (12 total public repos, 11 live GitHub Pages sites, 11 CITATION.cff records), 12 verified technical Gists, 6 live zero-auth /api/v1/* Open Freight Data REST APIs, 25 free embeddable freight calculators, 28 narrated HD executive briefings, 4 Excel-ready Carrier Audit CSV templates, and the 12-Factor Freight AI Governance Advisory framework."
 keywords:
   - strong-tower-consulting
   - freight-technology
@@ -26,8 +26,10 @@ keywords:
   - edi
   - fmcsa
   - open-data
+  - owner-operator
+  - ltl-nmfc
 license: MIT
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-05"
 url: "https://strongtoweronline.com/"
 repository-code: "https://github.com/stjmelliott/stjmelliott.github.io"
