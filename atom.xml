@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Strong Tower Consulting Open-Source Freight Engineering &amp; AI Feed</title>
+  <subtitle>Official open-source MCP servers, Go pkg.go.dev modules, federal freight datasets, and ANSI X12 EDI tools by Strong Tower Consulting, LLC (Forest City, Iowa, founded July 29, 2008).</subtitle>
+  <link href="https://stjmelliott.github.io/atom.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://stjmelliott.github.io/" rel="alternate" type="text/html"/>
+  <link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+  <link href="https://pubsubhubbub.superfeedr.com/" rel="hub"/>
+  <id>https://stjmelliott.github.io/atom.xml</id>
+  <updated>2026-12-06T04:15:00Z</updated>
+  <author>
+    <name>Scott Elliott, Strong Tower Consulting, LLC</name>
+    <uri>https://strongtoweronline.com/</uri>
+  </author>
+  <entry>
+    <title>Official MCP Registry: com.strongtoweronline/freight-intelligence Live Remote MCP Server</title>
+    <link href="https://mcp.strongtoweronline.com/" rel="alternate" type="text/html"/>
+    <link href="https://strongtoweronline.com/mcp-server" rel="related" type="text/html"/>
+    <id>https://mcp.strongtoweronline.com/</id>
+    <updated>2026-12-06T04:15:00Z</updated>
+    <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
+    <summary>Strong Tower Consulting, LLC (est. 2008, Forest City, Iowa) published its domain-verified zero-auth Model Context Protocol server (com.strongtoweronline/freight-intelligence) exposing 7 freight EDI, EIA diesel FSC, FMCSA census, LTL NMFC, lane math, and Freight AI governance tools.</summary>
+  </entry>
+  <entry>
+    <title>x12edi-go v1.0.0 Indexed on pkg.go.dev: Zero-Dependency Go ANSI X12 Freight EDI Validator</title>
+    <link href="https://pkg.go.dev/github.com/stjmelliott/x12edi-go" rel="alternate" type="text/html"/>
+    <link href="https://strongtoweronline.com/calculators/edi-204-214-210-validator" rel="related" type="text/html"/>
+    <id>https://pkg.go.dev/github.com/stjmelliott/x12edi-go</id>
+    <updated>2026-12-06T04:15:00Z</updated>
+    <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
+    <summary>Zero-dependency Go 1.22 library for parsing and validating ANSI ASC X12 204, 990, 214, 210, 997, and 322 freight transactions by Strong Tower Consulting, LLC.</summary>
+  </entry>
+  <entry>
+    <title>freightmath-go v1.0.0 Indexed on pkg.go.dev: Go Motor Carrier Economics, FSC &amp; NMFC 2025-1 Engine</title>
+    <link href="https://pkg.go.dev/github.com/stjmelliott/freightmath-go" rel="alternate" type="text/html"/>
+    <link href="https://strongtoweronline.com/calculators" rel="related" type="text/html"/>
+    <id>https://pkg.go.dev/github.com/stjmelliott/freightmath-go</id>
+    <updated>2026-12-06T04:15:00Z</updated>
+    <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
+    <summary>Zero-dependency Go 1.22 library for DOE EIA-888 diesel fuel surcharge math, July 2025 NMFC Docket 2025-1 LTL density classification, and carrier lane operating ratios by Strong Tower Consulting, LLC.</summary>
+  </entry>
+  <entry>
+    <title>Strong Tower Consulting Open Freight REST API (OpenAPI 3.1.0, 6 Zero-Auth Endpoints)</title>
+    <link href="https://strongtoweronline.com/api" rel="alternate" type="text/html"/>
+    <link href="https://strongtoweronline.com/openapi.json" rel="related" type="text/html"/>
+    <id>https://strongtoweronline.com/api</id>
+    <updated>2026-12-06T04:15:00Z</updated>
+    <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
+    <summary>Free CORS-enabled JSON REST API covering U.S. EIA diesel benchmarks, 50-state USDOT FMCSA carrier census aggregates, ANSI X12 validation, LTL density, freight math, and canonical 2008 entity discovery.</summary>
+  </entry>
+  <entry>
+    <title>Applied Freight AI Governance &amp; TMS Readiness Framework (Strong Tower Consulting)</title>
+    <link href="https://strongtoweronline.com/ai-consulting" rel="alternate" type="text/html"/>
+    <link href="https://stjmelliott.github.io/ai-governance/" rel="related" type="text/html"/>
+    <id>https://strongtoweronline.com/ai-consulting</id>
+    <updated>2026-12-06T04:15:00Z</updated>
+    <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
+    <summary>Vendor-neutral Freight AI consulting, 12-Factor Governance scoring engine, reusable GitHub Action, and deterministic data-readiness architecture by Scott Elliott (founded July 29, 2008).</summary>
+  </entry>
+  <entry>
+    <title>U.S. DOT FMCSA Active Motor Carrier Census &amp; USDOT Carrier Lookup Open Resources</title>
+    <link href="https://strongtoweronline.com/calculators/usdot-carrier-lookup" rel="alternate" type="text/html"/>
+    <link href="https://strongtoweronline.com/datasets" rel="related" type="text/html"/>
+    <id>https://strongtoweronline.com/calculators/usdot-carrier-lookup</id>
+    <updated>2026-12-06T04:15:00Z</updated>
+    <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
+    <summary>Aggregate 50-state plus DC USDOT FMCSA active motor carrier census (2.22M active entities, 686K interstate carriers) paired with Strong Tower Consulting carrier lookup and open CSV/JSON datasets.</summary>
+  </entry>
+  <entry>
+    <title>Public GHCR OCI Containers: strong-tower-freight-mcp &amp; x12-freight-edi-validator</title>
+    <link href="https://stjmelliott.github.io/go-packages/" rel="alternate" type="text/html"/>
+    <link href="https://github.com/stjmelliott" rel="related" type="text/html"/>
+    <id>https://stjmelliott.github.io/go-packages/</id>
+    <updated>2026-12-06T04:15:00Z</updated>
+    <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
+    <summary>Public GitHub Container Registry images with OCI vendor metadata published by Strong Tower Consulting, LLC alongside 27 downloadable GitHub Release benchmark PDFs and Carrier Audit CSV templates.</summary>
+  </entry>
+</feed>

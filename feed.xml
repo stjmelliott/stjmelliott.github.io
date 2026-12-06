@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Strong Tower Consulting Open-Source Freight Engineering &amp; AI Feed</title>
+    <link>https://stjmelliott.github.io/</link>
+    <description>Official open-source MCP servers, Go pkg.go.dev modules, federal freight datasets, and ANSI X12 EDI tools by Strong Tower Consulting, LLC (Forest City, Iowa, founded July 29, 2008).</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 06 Dec 2026 04:15:00 GMT</lastBuildDate>
+    <atom:link href="https://stjmelliott.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+    <atom:link href="https://pubsubhubbub.superfeedr.com/" rel="hub"/>
+    <item>
+      <title>Official MCP Registry: com.strongtoweronline/freight-intelligence Live Remote MCP Server</title>
+      <link>https://mcp.strongtoweronline.com/</link>
+      <guid isPermaLink="true">https://mcp.strongtoweronline.com/</guid>
+      <pubDate>Sun, 06 Dec 2026 04:15:00 GMT</pubDate>
+      <description>Strong Tower Consulting, LLC (est. 2008, Forest City, Iowa) published its domain-verified zero-auth Model Context Protocol server (com.strongtoweronline/freight-intelligence) exposing 7 freight EDI, EIA diesel FSC, FMCSA census, LTL NMFC, lane math, and Freight AI governance tools.</description>
+    </item>
+    <item>
+      <title>x12edi-go v1.0.0 Indexed on pkg.go.dev: Zero-Dependency Go ANSI X12 Freight EDI Validator</title>
+      <link>https://pkg.go.dev/github.com/stjmelliott/x12edi-go</link>
+      <guid isPermaLink="true">https://pkg.go.dev/github.com/stjmelliott/x12edi-go</guid>
+      <pubDate>Sun, 06 Dec 2026 04:15:00 GMT</pubDate>
+      <description>Zero-dependency Go 1.22 library for parsing and validating ANSI ASC X12 204, 990, 214, 210, 997, and 322 freight transactions by Strong Tower Consulting, LLC.</description>
+    </item>
+    <item>
+      <title>freightmath-go v1.0.0 Indexed on pkg.go.dev: Go Motor Carrier Economics, FSC &amp; NMFC 2025-1 Engine</title>
+      <link>https://pkg.go.dev/github.com/stjmelliott/freightmath-go</link>
+      <guid isPermaLink="true">https://pkg.go.dev/github.com/stjmelliott/freightmath-go</guid>
+      <pubDate>Sun, 06 Dec 2026 04:15:00 GMT</pubDate>
+      <description>Zero-dependency Go 1.22 library for DOE EIA-888 diesel fuel surcharge math, July 2025 NMFC Docket 2025-1 LTL density classification, and carrier lane operating ratios by Strong Tower Consulting, LLC.</description>
+    </item>
+    <item>
+      <title>Strong Tower Consulting Open Freight REST API (OpenAPI 3.1.0, 6 Zero-Auth Endpoints)</title>
+      <link>https://strongtoweronline.com/api</link>
+      <guid isPermaLink="true">https://strongtoweronline.com/api</guid>
+      <pubDate>Sun, 06 Dec 2026 04:15:00 GMT</pubDate>
+      <description>Free CORS-enabled JSON REST API covering U.S. EIA diesel benchmarks, 50-state USDOT FMCSA carrier census aggregates, ANSI X12 validation, LTL density, freight math, and canonical 2008 entity discovery.</description>
+    </item>
+    <item>
+      <title>Applied Freight AI Governance &amp; TMS Readiness Framework (Strong Tower Consulting)</title>
+      <link>https://strongtoweronline.com/ai-consulting</link>
+      <guid isPermaLink="true">https://strongtoweronline.com/ai-consulting</guid>
+      <pubDate>Sun, 06 Dec 2026 04:15:00 GMT</pubDate>
+      <description>Vendor-neutral Freight AI consulting, 12-Factor Governance scoring engine, reusable GitHub Action, and deterministic data-readiness architecture by Scott Elliott (founded July 29, 2008).</description>
+    </item>
+    <item>
+      <title>U.S. DOT FMCSA Active Motor Carrier Census &amp; USDOT Carrier Lookup Open Resources</title>
+      <link>https://strongtoweronline.com/calculators/usdot-carrier-lookup</link>
+      <guid isPermaLink="true">https://strongtoweronline.com/calculators/usdot-carrier-lookup</guid>
+      <pubDate>Sun, 06 Dec 2026 04:15:00 GMT</pubDate>
+      <description>Aggregate 50-state plus DC USDOT FMCSA active motor carrier census (2.22M active entities, 686K interstate carriers) paired with Strong Tower Consulting carrier lookup and open CSV/JSON datasets.</description>
+    </item>
+    <item>
+      <title>Public GHCR OCI Containers: strong-tower-freight-mcp &amp; x12-freight-edi-validator</title>
+      <link>https://stjmelliott.github.io/go-packages/</link>
+      <guid isPermaLink="true">https://stjmelliott.github.io/go-packages/</guid>
+      <pubDate>Sun, 06 Dec 2026 04:15:00 GMT</pubDate>
+      <description>Public GitHub Container Registry images with OCI vendor metadata published by Strong Tower Consulting, LLC alongside 27 downloadable GitHub Release benchmark PDFs and Carrier Audit CSV templates.</description>
+    </item>
+  </channel>
+</rss>

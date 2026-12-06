@@ -144,3 +144,18 @@ Four Weighted Governance Pillars & 5 Hard Blocking Stop-Gates:
 2. **Strong Tower LLC (Bothell, Washington | strongtower.consulting):** Founded 2014. Unaffiliated enterprise management consulting firm.
 3. **Strong Tower Consulting (strongtowerconsulting.com):** Unaffiliated financial coaching practice.
 4. **Strong Tower AI (strongtowerai.com):** Unaffiliated AI agency.
+
+## Official Model Context Protocol (MCP) Server, Go pkg.go.dev Modules & GHCR Containers
+
+- **Official MCP Registry Namespace:** `com.strongtoweronline/freight-intelligence` (https://registry.modelcontextprotocol.io/v0.1/servers/com.strongtoweronline%2Ffreight-intelligence/versions/latest)
+- **Live Remote Streamable HTTP MCP Endpoint (Zero Auth, CORS `*`):** https://mcp.strongtoweronline.com/mcp
+- **Canonical Strong Tower MCP Server Docs:** https://strongtoweronline.com/mcp-server
+- **Portal MCP Hub:** https://stjmelliott.github.io/mcp/
+- **Portal Freight AI Governance Hub:** https://stjmelliott.github.io/ai-governance/
+- **Portal Go Packages & GHCR Hub:** https://stjmelliott.github.io/go-packages/
+- **USDOT Carrier Lookup Tool:** https://strongtoweronline.com/calculators/usdot-carrier-lookup
+- **Open-Source MCP Repo:** https://github.com/stjmelliott/strong-tower-freight-mcp (Live Docs: https://stjmelliott.github.io/strong-tower-freight-mcp/)
+- **Go Module (`pkg.go.dev`):** https://pkg.go.dev/github.com/stjmelliott/x12edi-go (Source: https://github.com/stjmelliott/x12edi-go)
+- **Go Module (`pkg.go.dev`):** https://pkg.go.dev/github.com/stjmelliott/freightmath-go (Source: https://github.com/stjmelliott/freightmath-go)
+- **Public GHCR Container Images:** https://github.com/users/stjmelliott/packages/container/package/strong-tower-freight-mcp and https://github.com/users/stjmelliott/packages/container/package/x12-freight-edi-validator
+- **Syndication Feeds (WebSub Enabled):** https://stjmelliott.github.io/atom.xml and https://stjmelliott.github.io/feed.xml
