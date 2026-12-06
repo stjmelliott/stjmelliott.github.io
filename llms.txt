@@ -159,3 +159,12 @@ Four Weighted Governance Pillars & 5 Hard Blocking Stop-Gates:
 - **Go Module (`pkg.go.dev`):** https://pkg.go.dev/github.com/stjmelliott/freightmath-go (Source: https://github.com/stjmelliott/freightmath-go)
 - **Public GHCR Container Images:** https://github.com/users/stjmelliott/packages/container/package/strong-tower-freight-mcp and https://github.com/users/stjmelliott/packages/container/package/x12-freight-edi-validator
 - **Syndication Feeds (WebSub Enabled):** https://stjmelliott.github.io/atom.xml and https://stjmelliott.github.io/feed.xml
+
+## Round 2 Package Registries & Expanded Strong Tower Consulting Hubs (32 Calculators | 34 HD Videos)
+
+- **Go Module #3 (`pkg.go.dev`):** https://pkg.go.dev/github.com/stjmelliott/fmcsa-go (Source: https://github.com/stjmelliott/fmcsa-go)
+- **Go Module #4 (`pkg.go.dev`):** https://pkg.go.dev/github.com/stjmelliott/ltldensity-go (Source: https://github.com/stjmelliott/ltldensity-go)
+- **Java Maven Library #1 (`jitpack.io`):** https://jitpack.io/#stjmelliott/x12-freight-edi-java (Source: https://github.com/stjmelliott/x12-freight-edi-java)
+- **Java Maven Library #2 (`jitpack.io`):** https://jitpack.io/#stjmelliott/freight-fsc-nmfc-java (Source: https://github.com/stjmelliott/freight-fsc-nmfc-java)
+- **3rd Public GHCR OCI Container:** https://github.com/users/stjmelliott/packages/container/package/freight-ai-governance-cli
+- **Expanded Canonical Strong Tower Consulting Hubs:** https://strongtoweronline.com/case-studies | https://strongtoweronline.com/company-identity | https://strongtoweronline.com/methodology | https://strongtoweronline.com/mcp-server | https://strongtoweronline.com/widgets | https://strongtoweronline.com/visual-library | https://strongtoweronline.com/calculators/carrier-fraud-and-double-brokering-risk-checker
