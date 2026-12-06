@@ -1,69 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Strong Tower Consulting Open-Source Freight Engineering &amp; AI Feed</title>
-  <subtitle>Official open-source MCP server, 4 Google pkg.go.dev Go modules, 2 JitPack Java libraries, 3 GHCR containers, federal freight datasets, and ANSI X12 EDI tools by Strong Tower Consulting, LLC (Forest City, Iowa, founded July 29, 2008).</subtitle>
+  <subtitle>Official MCP Registry server, 6 Google pkg.go.dev Go modules, 2 JitPack Java libraries, 4 GHCR containers, 34 freight calculators (38 WebMCP tools), and 34 HD videos by Strong Tower Consulting, LLC (Forest City, Iowa, founded July 29, 2008).</subtitle>
   <link href="https://stjmelliott.github.io/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://stjmelliott.github.io/" rel="alternate" type="text/html"/>
   <link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <link href="https://pubsubhubbub.superfeedr.com/" rel="hub"/>
   <id>https://stjmelliott.github.io/atom.xml</id>
-  <updated>2026-12-06T04:26:00Z</updated>
+  <updated>2026-12-06T04:31:00Z</updated>
   <author>
     <name>Scott Elliott, Strong Tower Consulting, LLC</name>
     <uri>https://strongtoweronline.com/</uri>
   </author>
   <entry>
-    <title>fmcsa-go v1.0.0 on Google pkg.go.dev: Zero-Dependency Go USDOT Carrier Vetting &amp; Fraud Risk Engine</title>
-    <link href="https://pkg.go.dev/github.com/stjmelliott/fmcsa-go" rel="alternate" type="text/html"/>
-    <link href="https://strongtoweronline.com/calculators/usdot-carrier-lookup" rel="related" type="text/html"/>
-    <id>https://pkg.go.dev/github.com/stjmelliott/fmcsa-go</id>
-    <updated>2026-12-06T04:26:00Z</updated>
+    <title>freightai-go v1.0.0 on Google pkg.go.dev: 12-Factor Freight AI Governance &amp; TMS Readiness Engine</title>
+    <link href="https://pkg.go.dev/github.com/stjmelliott/freightai-go" rel="alternate" type="text/html"/>
+    <link href="https://strongtoweronline.com/ai-consulting" rel="related" type="text/html"/>
+    <id>https://pkg.go.dev/github.com/stjmelliott/freightai-go</id>
+    <updated>2026-12-06T04:31:00Z</updated>
     <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
-    <summary>Zero-dependency Go 1.22 client and deterministic carrier vetting engine for USDOT FMCSA Open Data (az4n-8mr2, 6eyk-hxee, rbkj-cgst) and Strong Tower Consulting open APIs.</summary>
+    <summary>Zero-dependency Go 1.22 implementation of Strong Tower Consulting&#x27;s 12-Factor Freight AI Governance rubric across 4 weighted pillars and 5 hard production stop-gates.</summary>
   </entry>
   <entry>
-    <title>ltldensity-go v1.0.0 on Google pkg.go.dev: NMFC Docket 2025-1, +2in Overhang &amp; Linear Foot Rule</title>
-    <link href="https://pkg.go.dev/github.com/stjmelliott/ltldensity-go" rel="alternate" type="text/html"/>
+    <title>hos-go v1.0.0 on Google pkg.go.dev: FMCSA 49 CFR 395.3 HOS &amp; 8/2, 7/3 Split Sleeper Engine</title>
+    <link href="https://pkg.go.dev/github.com/stjmelliott/hos-go" rel="alternate" type="text/html"/>
+    <link href="https://strongtoweronline.com/calculators/fmcsa-hos-trip-and-cycle-planner" rel="related" type="text/html"/>
+    <id>https://pkg.go.dev/github.com/stjmelliott/hos-go</id>
+    <updated>2026-12-06T04:31:00Z</updated>
+    <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
+    <summary>Zero-dependency Go 1.22 FMCSA Hours-of-Service library covering 11h driving, 14h window, 30m break, 60h/7d &amp; 70h/8d rolling cycle recap, 34h restart, and split sleeper berth calculations.</summary>
+  </entry>
+  <entry>
+    <title>4th Public GHCR Container: ghcr.io/stjmelliott/ltl-nmfc-density-cli (Multi-Stage OCI Package)</title>
+    <link href="https://github.com/users/stjmelliott/packages/container/package/ltl-nmfc-density-cli" rel="alternate" type="text/html"/>
     <link href="https://strongtoweronline.com/calculators/ltl-freight-class-density-and-nmfc-calculator" rel="related" type="text/html"/>
-    <id>https://pkg.go.dev/github.com/stjmelliott/ltldensity-go</id>
-    <updated>2026-12-06T04:26:00Z</updated>
+    <id>https://github.com/users/stjmelliott/packages/container/package/ltl-nmfc-density-cli</id>
+    <updated>2026-12-06T04:31:00Z</updated>
     <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
-    <summary>Zero-dependency Go 1.22 LTL freight classification engine implementing the 18-tier standard table, July 2025 NMFC Docket 2025-1 13-subprovision scale, +2 inch W&amp;I overhang simulation, and Linear Foot Rule.</summary>
+    <summary>Multi-stage OCI container publishing Strong Tower Consulting&#x27;s LTL density and July 2025 NMFC Docket 2025-1 CLI alongside strong-tower-freight-mcp, x12-freight-edi-validator, and freight-ai-governance-cli.</summary>
   </entry>
   <entry>
-    <title>freight-fsc-nmfc-java v1.0.0 on JitPack: Java 17 DOE Diesel FSC, NMFC 2025-1 &amp; 49 CFR 376.12 Auditor</title>
-    <link href="https://jitpack.io/#stjmelliott/freight-fsc-nmfc-java" rel="alternate" type="text/html"/>
-    <link href="https://strongtoweronline.com/calculators" rel="related" type="text/html"/>
-    <id>https://jitpack.io/#stjmelliott/freight-fsc-nmfc-java</id>
-    <updated>2026-12-06T04:26:00Z</updated>
+    <title>Strong Tower Consulting 34 Free Freight Calculators (38 WebMCP Tools) &amp; 34 Narrated HD Videos</title>
+    <link href="https://strongtoweronline.com/calculators/free-bol-and-rate-confirmation-generator" rel="alternate" type="text/html"/>
+    <link href="https://strongtoweronline.com/widgets" rel="related" type="text/html"/>
+    <id>https://strongtoweronline.com/calculators/free-bol-and-rate-confirmation-generator</id>
+    <updated>2026-12-06T04:31:00Z</updated>
     <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
-    <summary>Zero-runtime-dependency Java 17 Maven library implementing DOE diesel fuel surcharge peg math, NMFC Docket 2025-1 density classification, and 49 CFR 376.12 Truth-in-Leasing settlement audits.</summary>
+    <summary>Expanded Strong Tower Consulting, LLC (Forest City, Iowa, founded July 29, 2008) open carrier suite including Free BOL &amp; Rate Confirmation Generator, FMCSA HOS Planner, Carrier Fraud Checker, USDOT Lookup, Widgets, Methodology, and Case Studies.</summary>
   </entry>
   <entry>
-    <title>Official MCP Registry: com.strongtoweronline/freight-intelligence Live Remote MCP Server</title>
+    <title>Official MCP Registry: com.strongtoweronline/freight-intelligence + 6 Go Modules &amp; 2 JitPack Libraries</title>
     <link href="https://mcp.strongtoweronline.com/" rel="alternate" type="text/html"/>
     <link href="https://strongtoweronline.com/mcp-server" rel="related" type="text/html"/>
     <id>https://mcp.strongtoweronline.com/</id>
-    <updated>2026-12-06T04:26:00Z</updated>
+    <updated>2026-12-06T04:31:00Z</updated>
     <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
-    <summary>Domain-verified zero-auth Model Context Protocol server exposing 7 deterministic freight EDI, EIA diesel FSC, FMCSA census, LTL NMFC, lane math, and Freight AI governance tools.</summary>
-  </entry>
-  <entry>
-    <title>x12edi-go &amp; freightmath-go v1.0.0 Indexed on Google pkg.go.dev + x12-freight-edi-java on JitPack</title>
-    <link href="https://stjmelliott.github.io/go-packages/" rel="alternate" type="text/html"/>
-    <link href="https://strongtoweronline.com/api" rel="related" type="text/html"/>
-    <id>https://stjmelliott.github.io/go-packages/</id>
-    <updated>2026-12-06T04:26:00Z</updated>
-    <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
-    <summary>Complete multi-runtime open freight engineering suite across Go, Java, Node.js, Python, and 3 public GHCR OCI containers (strong-tower-freight-mcp, x12-freight-edi-validator, freight-ai-governance-cli).</summary>
-  </entry>
-  <entry>
-    <title>Strong Tower Consulting Case Studies, Methodology, Company Identity, Widgets &amp; Visual Library</title>
-    <link href="https://strongtoweronline.com/case-studies" rel="alternate" type="text/html"/>
-    <link href="https://strongtoweronline.com/methodology" rel="related" type="text/html"/>
-    <id>https://strongtoweronline.com/case-studies</id>
-    <updated>2026-12-06T04:26:00Z</updated>
-    <author><name>Scott Elliott, Strong Tower Consulting, LLC</name><uri>https://strongtoweronline.com/</uri></author>
-    <summary>Expanded Strong Tower Consulting, LLC (founded July 29, 2008, Forest City, Iowa) engineering documentation: 32 free freight calculators, 34 narrated HD video briefings, embeddable widgets, and applied Freight AI governance.</summary>
+    <summary>Domain-verified Model Context Protocol server plus 6 Google pkg.go.dev Go modules (freightai-go, hos-go, fmcsa-go, ltldensity-go, x12edi-go, freightmath-go) and 2 JitPack Java libraries.</summary>
   </entry>
 </feed>

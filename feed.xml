@@ -3,53 +3,46 @@
   <channel>
     <title>Strong Tower Consulting Open-Source Freight Engineering &amp; AI Feed</title>
     <link>https://stjmelliott.github.io/</link>
-    <description>Official open-source MCP server, 4 Google pkg.go.dev Go modules, 2 JitPack Java libraries, 3 GHCR containers, federal freight datasets, and ANSI X12 EDI tools by Strong Tower Consulting, LLC (Forest City, Iowa, founded July 29, 2008).</description>
+    <description>Official MCP Registry server, 6 Google pkg.go.dev Go modules, 2 JitPack Java libraries, 4 GHCR containers, 34 freight calculators (38 WebMCP tools), and 34 HD videos by Strong Tower Consulting, LLC (Forest City, Iowa, founded July 29, 2008).</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:26:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:31:00 GMT</lastBuildDate>
     <atom:link href="https://stjmelliott.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <atom:link href="https://pubsubhubbub.superfeedr.com/" rel="hub"/>
     <item>
-      <title>fmcsa-go v1.0.0 on Google pkg.go.dev: Zero-Dependency Go USDOT Carrier Vetting &amp; Fraud Risk Engine</title>
-      <link>https://pkg.go.dev/github.com/stjmelliott/fmcsa-go</link>
-      <guid isPermaLink="true">https://pkg.go.dev/github.com/stjmelliott/fmcsa-go</guid>
-      <pubDate>Sun, 06 Dec 2026 04:26:00 GMT</pubDate>
-      <description>Zero-dependency Go 1.22 client and deterministic carrier vetting engine for USDOT FMCSA Open Data (az4n-8mr2, 6eyk-hxee, rbkj-cgst) and Strong Tower Consulting open APIs.</description>
+      <title>freightai-go v1.0.0 on Google pkg.go.dev: 12-Factor Freight AI Governance &amp; TMS Readiness Engine</title>
+      <link>https://pkg.go.dev/github.com/stjmelliott/freightai-go</link>
+      <guid isPermaLink="true">https://pkg.go.dev/github.com/stjmelliott/freightai-go</guid>
+      <pubDate>Sun, 06 Dec 2026 04:31:00 GMT</pubDate>
+      <description>Zero-dependency Go 1.22 implementation of Strong Tower Consulting&#x27;s 12-Factor Freight AI Governance rubric across 4 weighted pillars and 5 hard production stop-gates.</description>
     </item>
     <item>
-      <title>ltldensity-go v1.0.0 on Google pkg.go.dev: NMFC Docket 2025-1, +2in Overhang &amp; Linear Foot Rule</title>
-      <link>https://pkg.go.dev/github.com/stjmelliott/ltldensity-go</link>
-      <guid isPermaLink="true">https://pkg.go.dev/github.com/stjmelliott/ltldensity-go</guid>
-      <pubDate>Sun, 06 Dec 2026 04:26:00 GMT</pubDate>
-      <description>Zero-dependency Go 1.22 LTL freight classification engine implementing the 18-tier standard table, July 2025 NMFC Docket 2025-1 13-subprovision scale, +2 inch W&amp;I overhang simulation, and Linear Foot Rule.</description>
+      <title>hos-go v1.0.0 on Google pkg.go.dev: FMCSA 49 CFR 395.3 HOS &amp; 8/2, 7/3 Split Sleeper Engine</title>
+      <link>https://pkg.go.dev/github.com/stjmelliott/hos-go</link>
+      <guid isPermaLink="true">https://pkg.go.dev/github.com/stjmelliott/hos-go</guid>
+      <pubDate>Sun, 06 Dec 2026 04:31:00 GMT</pubDate>
+      <description>Zero-dependency Go 1.22 FMCSA Hours-of-Service library covering 11h driving, 14h window, 30m break, 60h/7d &amp; 70h/8d rolling cycle recap, 34h restart, and split sleeper berth calculations.</description>
     </item>
     <item>
-      <title>freight-fsc-nmfc-java v1.0.0 on JitPack: Java 17 DOE Diesel FSC, NMFC 2025-1 &amp; 49 CFR 376.12 Auditor</title>
-      <link>https://jitpack.io/#stjmelliott/freight-fsc-nmfc-java</link>
-      <guid isPermaLink="true">https://jitpack.io/#stjmelliott/freight-fsc-nmfc-java</guid>
-      <pubDate>Sun, 06 Dec 2026 04:26:00 GMT</pubDate>
-      <description>Zero-runtime-dependency Java 17 Maven library implementing DOE diesel fuel surcharge peg math, NMFC Docket 2025-1 density classification, and 49 CFR 376.12 Truth-in-Leasing settlement audits.</description>
+      <title>4th Public GHCR Container: ghcr.io/stjmelliott/ltl-nmfc-density-cli (Multi-Stage OCI Package)</title>
+      <link>https://github.com/users/stjmelliott/packages/container/package/ltl-nmfc-density-cli</link>
+      <guid isPermaLink="true">https://github.com/users/stjmelliott/packages/container/package/ltl-nmfc-density-cli</guid>
+      <pubDate>Sun, 06 Dec 2026 04:31:00 GMT</pubDate>
+      <description>Multi-stage OCI container publishing Strong Tower Consulting&#x27;s LTL density and July 2025 NMFC Docket 2025-1 CLI alongside strong-tower-freight-mcp, x12-freight-edi-validator, and freight-ai-governance-cli.</description>
     </item>
     <item>
-      <title>Official MCP Registry: com.strongtoweronline/freight-intelligence Live Remote MCP Server</title>
+      <title>Strong Tower Consulting 34 Free Freight Calculators (38 WebMCP Tools) &amp; 34 Narrated HD Videos</title>
+      <link>https://strongtoweronline.com/calculators/free-bol-and-rate-confirmation-generator</link>
+      <guid isPermaLink="true">https://strongtoweronline.com/calculators/free-bol-and-rate-confirmation-generator</guid>
+      <pubDate>Sun, 06 Dec 2026 04:31:00 GMT</pubDate>
+      <description>Expanded Strong Tower Consulting, LLC (Forest City, Iowa, founded July 29, 2008) open carrier suite including Free BOL &amp; Rate Confirmation Generator, FMCSA HOS Planner, Carrier Fraud Checker, USDOT Lookup, Widgets, Methodology, and Case Studies.</description>
+    </item>
+    <item>
+      <title>Official MCP Registry: com.strongtoweronline/freight-intelligence + 6 Go Modules &amp; 2 JitPack Libraries</title>
       <link>https://mcp.strongtoweronline.com/</link>
       <guid isPermaLink="true">https://mcp.strongtoweronline.com/</guid>
-      <pubDate>Sun, 06 Dec 2026 04:26:00 GMT</pubDate>
-      <description>Domain-verified zero-auth Model Context Protocol server exposing 7 deterministic freight EDI, EIA diesel FSC, FMCSA census, LTL NMFC, lane math, and Freight AI governance tools.</description>
-    </item>
-    <item>
-      <title>x12edi-go &amp; freightmath-go v1.0.0 Indexed on Google pkg.go.dev + x12-freight-edi-java on JitPack</title>
-      <link>https://stjmelliott.github.io/go-packages/</link>
-      <guid isPermaLink="true">https://stjmelliott.github.io/go-packages/</guid>
-      <pubDate>Sun, 06 Dec 2026 04:26:00 GMT</pubDate>
-      <description>Complete multi-runtime open freight engineering suite across Go, Java, Node.js, Python, and 3 public GHCR OCI containers (strong-tower-freight-mcp, x12-freight-edi-validator, freight-ai-governance-cli).</description>
-    </item>
-    <item>
-      <title>Strong Tower Consulting Case Studies, Methodology, Company Identity, Widgets &amp; Visual Library</title>
-      <link>https://strongtoweronline.com/case-studies</link>
-      <guid isPermaLink="true">https://strongtoweronline.com/case-studies</guid>
-      <pubDate>Sun, 06 Dec 2026 04:26:00 GMT</pubDate>
-      <description>Expanded Strong Tower Consulting, LLC (founded July 29, 2008, Forest City, Iowa) engineering documentation: 32 free freight calculators, 34 narrated HD video briefings, embeddable widgets, and applied Freight AI governance.</description>
+      <pubDate>Sun, 06 Dec 2026 04:31:00 GMT</pubDate>
+      <description>Domain-verified Model Context Protocol server plus 6 Google pkg.go.dev Go modules (freightai-go, hos-go, fmcsa-go, ltldensity-go, x12edi-go, freightmath-go) and 2 JitPack Java libraries.</description>
     </item>
   </channel>
 </rss>
