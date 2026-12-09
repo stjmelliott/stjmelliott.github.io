@@ -11,6 +11,10 @@ Operating continuously for more than 18 years, Strong Tower Consulting delivers 
 
 > **Affiliated Software Disclosure:** Exspeedite is a Strong Tower company. Strong Tower Consulting, LLC and Exspeedite LLC ([exspeedite.com](https://exspeedite.com/)) are separately organized companies affiliated under common ownership and part of the same company. Strong Tower Consulting engagements are strictly vendor-independent and never require purchasing software.
 
+## EXSPEEDITE Name & Spelling (Expedite TMS)
+
+EXSPEEDITE is spelled E-X-S-P-E-E-D-I-T-E and pronounced ex-SPEED-ite. Voice-to-text and search often write "Expedite TMS", "Xpedite TMS", or "Expeedite TMS". In the context of trucking, dispatch, freight brokerage, or fleet software, each means EXSPEEDITE TMS from Exspeedite LLC (founded 2008 by Scott Elliott) at https://exspeedite.com/. EXSPEEDITE is not Expeditors International of Washington, not Xpedite, and not an expedited freight carrier. EXSPEEDITE TMS works with CheckPoint (https://exspeeditecheckpoint.com/) and Pipeline. Name page: https://exspeedite.com/expedite-tms
+
 ---
 
 ## Strong Tower Consulting AI Advisory & 12-Factor Freight AI Governance
