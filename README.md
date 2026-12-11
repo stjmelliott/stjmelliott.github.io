@@ -89,13 +89,13 @@ MIT License. Copyright (c) 2026 Strong Tower Consulting, LLC. See [LICENSE](LICE
 
 ---
 
-## EXSPEEDITE TMS — Brand Hub & 10 Open-Source Freight/AI Repositories (Since 2008)
+## EXSPEEDITE TMS — Brand Hub & 12 Open-Source Freight/AI Repositories, 17+ Widgets & 25/25 AI Evals (Since 2008)
 
 *Exspeedite is a Strong Tower company — Exspeedite and Strong Tower Consulting, LLC are part of the same company.*
 
 - **EXSPEEDITE Brand & Product Hub:** https://exspeedite.com/brand-hub · [What's New (Dec 2026)](https://exspeedite.com/whats-new) · [Interactive API Playground](https://exspeedite.com/api-playground) · [6-Protocol Agentic Web Discovery Hub](https://exspeedite.com/agentic-web-discovery)
 - **Live Zero-Auth Endpoints:** MCP v1.5.0 (`https://exspeedite.com/mcp`, 24 tools) · A2A v1.0 (`https://exspeedite.com/a2a`) · NLWeb (`https://exspeedite.com/ask`) · OpenAPI 3.1 (`https://exspeedite.com/openapi.json`) · `llms.txt` (`https://exspeedite.com/llms.txt`)
-- **10 Public EXSPEEDITE Open-Source Repos:**
+- **12 Public EXSPEEDITE Open-Source Repos (17+ Shadow DOM Widgets · 20+ Flagship Hubs · 25/25 Live AI Evals):**
   1. [exspeedite-freight-ai-toolkit](https://github.com/stjmelliott/exspeedite-freight-ai-toolkit) (8 MIT/CC-BY-4.0 packages + 1-Click Colab)
   2. [exspeedite-freight-mcp](https://github.com/stjmelliott/exspeedite-freight-mcp) (Standalone MCP v1.5.0 server + multi-framework cookbook)
   3. [edi-x12-freight-corpus](https://github.com/stjmelliott/edi-x12-freight-corpus) (ANSI X12 204/990/214/210/997/322 parser + 6 validated samples)
@@ -106,3 +106,5 @@ MIT License. Copyright (c) 2026 Strong Tower Consulting, LLC. See [LICENSE](LICE
   8. [freight-scale-ticket-engine](https://github.com/stjmelliott/freight-scale-ticket-engine) (USDA Grain/Aggregates/Liquids/Scrap unit-weight rating)
   9. [freight-margin-detention-shield](https://github.com/stjmelliott/freight-margin-detention-shield) (Pre-billing margin floor & CheckPoint GPS detention proof)
   10. [tms-voice-policy-gate](https://github.com/stjmelliott/tms-voice-policy-gate) (3-Lock Opt-In, portal isolation & Risk Tiers 0–3 governance)
+  11. [exspeedite-freight-widgets](https://github.com/stjmelliott/exspeedite-freight-widgets) (17 cataloged Shadow DOM freight calculators + unified auto-loader, `v1.2.0`)
+  12. [freight-ai-eval-benchmarks](https://github.com/stjmelliott/freight-ai-eval-benchmarks) (25/25 live AI ground-truth eval suite + 5-language starters + Postman v2.1, `v1.1.0`)
