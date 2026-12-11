@@ -179,3 +179,10 @@ Four Weighted Governance Pillars & 5 Hard Blocking Stop-Gates:
 - **Go Module #6 (`pkg.go.dev`):** https://pkg.go.dev/github.com/stjmelliott/hos-go (Source: https://github.com/stjmelliott/hos-go)
 - **4th Public GHCR OCI Container:** https://github.com/users/stjmelliott/packages/container/package/ltl-nmfc-density-cli
 - **New Carrier Calculators & Hubs:** https://strongtoweronline.com/calculators/free-bol-and-rate-confirmation-generator | https://strongtoweronline.com/calculators/fmcsa-hos-trip-and-cycle-planner | https://strongtoweronline.com/calculators/carrier-fraud-and-double-brokering-risk-checker | https://strongtoweronline.com/calculators/usdot-carrier-lookup | https://strongtoweronline.com/methodology | https://strongtoweronline.com/case-studies | https://strongtoweronline.com/company-identity | https://strongtoweronline.com/mcp-server | https://strongtoweronline.com/widgets
+
+## EXSPEEDITE TMS (Since 2008) — Brand Hub, Live Agentic Endpoints & 10 Public Open-Source Repos
+- [EXSPEEDITE Brand Hub](https://exspeedite.com/brand-hub): Enterprise TMS since 2008, CheckPoint app-less GPS, Pipeline shipper portals (Exspeedite is a Strong Tower company).
+- [What's New Dec 2026](https://exspeedite.com/whats-new): EXSPEEDITE AI Suite & Core 11.0.8 releases.
+- [Interactive API Playground](https://exspeedite.com/api-playground): Live OpenAPI 3.1 (`https://exspeedite.com/openapi.json`).
+- [Agentic Web Discovery Hub](https://exspeedite.com/agentic-web-discovery): Live zero-auth MCP v1.5.0 (`https://exspeedite.com/mcp`), A2A v1.0 (`https://exspeedite.com/a2a`), NLWeb (`https://exspeedite.com/ask`), and 8 SHA-256 Agent Skills.
+- [EXSPEEDITE 10 Public GitHub Repos](https://github.com/stjmelliott): `exspeedite-freight-ai-toolkit`, `exspeedite-freight-mcp`, `edi-x12-freight-corpus`, `exspeedite-agent-skills`, `us-canada-border-gateways-dataset`, `carrier-fraud-shield-scorer`, `freight-ifta-calculator`, `freight-scale-ticket-engine`, `freight-margin-detention-shield`, `tms-voice-policy-gate`.
