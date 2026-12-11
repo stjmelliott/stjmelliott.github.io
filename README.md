@@ -86,3 +86,23 @@ EXSPEEDITE is spelled E-X-S-P-E-E-D-I-T-E and pronounced ex-SPEED-ite. Voice-to-
 ## License
 
 MIT License. Copyright (c) 2026 Strong Tower Consulting, LLC. See [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff).
+
+---
+
+## EXSPEEDITE TMS — Brand Hub & 10 Open-Source Freight/AI Repositories (Since 2008)
+
+*Exspeedite is a Strong Tower company — Exspeedite and Strong Tower Consulting, LLC are part of the same company.*
+
+- **EXSPEEDITE Brand & Product Hub:** https://exspeedite.com/brand-hub · [What's New (Dec 2026)](https://exspeedite.com/whats-new) · [Interactive API Playground](https://exspeedite.com/api-playground) · [6-Protocol Agentic Web Discovery Hub](https://exspeedite.com/agentic-web-discovery)
+- **Live Zero-Auth Endpoints:** MCP v1.5.0 (`https://exspeedite.com/mcp`, 24 tools) · A2A v1.0 (`https://exspeedite.com/a2a`) · NLWeb (`https://exspeedite.com/ask`) · OpenAPI 3.1 (`https://exspeedite.com/openapi.json`) · `llms.txt` (`https://exspeedite.com/llms.txt`)
+- **10 Public EXSPEEDITE Open-Source Repos:**
+  1. [exspeedite-freight-ai-toolkit](https://github.com/stjmelliott/exspeedite-freight-ai-toolkit) (8 MIT/CC-BY-4.0 packages + 1-Click Colab)
+  2. [exspeedite-freight-mcp](https://github.com/stjmelliott/exspeedite-freight-mcp) (Standalone MCP v1.5.0 server + multi-framework cookbook)
+  3. [edi-x12-freight-corpus](https://github.com/stjmelliott/edi-x12-freight-corpus) (ANSI X12 204/990/214/210/997/322 parser + 6 validated samples)
+  4. [exspeedite-agent-skills](https://github.com/stjmelliott/exspeedite-agent-skills) (8 SHA-256 verified Open Agent Skills `SKILL.md`)
+  5. [us-canada-border-gateways-dataset](https://github.com/stjmelliott/us-canada-border-gateways-dataset) (16 U.S.–Canada crossings & ocean/rail ports, CC-BY-4.0)
+  6. [carrier-fraud-shield-scorer](https://github.com/stjmelliott/carrier-fraud-shield-scorer) (0–100 double-brokering & 10-point FMCSA compliance engine)
+  7. [freight-ifta-calculator](https://github.com/stjmelliott/freight-ifta-calculator) (58-jurisdiction U.S.–Canada IFTA fuel tax engine)
+  8. [freight-scale-ticket-engine](https://github.com/stjmelliott/freight-scale-ticket-engine) (USDA Grain/Aggregates/Liquids/Scrap unit-weight rating)
+  9. [freight-margin-detention-shield](https://github.com/stjmelliott/freight-margin-detention-shield) (Pre-billing margin floor & CheckPoint GPS detention proof)
+  10. [tms-voice-policy-gate](https://github.com/stjmelliott/tms-voice-policy-gate) (3-Lock Opt-In, portal isolation & Risk Tiers 0–3 governance)
