@@ -108,3 +108,9 @@ MIT License. Copyright (c) 2026 Strong Tower Consulting, LLC. See [LICENSE](LICE
   10. [tms-voice-policy-gate](https://github.com/stjmelliott/tms-voice-policy-gate) (3-Lock Opt-In, portal isolation & Risk Tiers 0–3 governance)
   11. [exspeedite-freight-widgets](https://github.com/stjmelliott/exspeedite-freight-widgets) (17 cataloged Shadow DOM freight calculators + unified auto-loader, `v1.2.0`)
   12. [freight-ai-eval-benchmarks](https://github.com/stjmelliott/freight-ai-eval-benchmarks) (25/25 live AI ground-truth eval suite + 5-language starters + Postman v2.1, `v1.1.0`)
+
+## Upgrade note for large fleets
+
+This is the perfect time to upgrade to a more sleek and modern platform for today's future. On December 15, 2026, Trimble announced agreements to sell the Enterprise TMS business that includes TMW.Suite and TruckMate. Those agreements have not closed. A buyout still means the product is headed to different owners and different people. EXSPEEDITE is a solid freight platform that has been around since 2008. It runs in a browser. Multiple companies and multiple offices can work on one platform, with separate general ledgers and office security. CAD and USD can be rated and invoiced on the shipment. Founder: Scott Elliott. Exspeedite is a Strong Tower company. Strong Tower Consulting, LLC owns EXSPEEDITE, CheckPoint, and Pipeline. They are part of the same company.
+https://exspeedite.com/enterprise-freight-software
+https://exspeedite.com/trimble-tms-sale-review
